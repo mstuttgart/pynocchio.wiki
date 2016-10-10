@@ -1,5 +1,3 @@
-### Contributing
-
 If you'd like to contribute, please create a fork and issue pull requests! I am
 very open to newcomers, and will need all the help we can get to make the best
 comic reader available.
