@@ -4,38 +4,42 @@ comic reader available.
 
 Ps: please, make your work on `develop` branch and send your pull request to `develop`branch to.
 
+### Get a clone
+
 Fork this repo and make a git clone with follow command:
 
-```bash
-git clone --recursive https://github.com/youusername/pynocchio.git
-```
+> git clone --recursive https://github.com/youusername/pynocchio.git
 
-Pynocchio Comic Reader makes use of follow dependences:
+### Install dependencies
 
-* To develop:
+Pynocchio Comic Reader makes use of follow dependencies:
+
 * Python 2.7
 * PySide and Qt tools (QtDesigner e QLinguist):
 
-```bash
-sudo apt-get install python-pyside pyside-tools qt4-designer qt4-linguist-tools qt4-dev-tools libqt4-sql-sqlite unrar-free
-```
+> sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.7-dev libxml2-dev libxslt1-dev qtmobility-dev libqtwebkit-dev pyside-tools qt4-designer qt4-linguist-tools qt4-dev-tools libqt4-sql-sqlite unrar-free
 
-* rarfile and peewee:
+Next step, create a python *virtualenv* inside of project directory.
 
-```bash
-sudo pip install rarfile peewee
-```
-
-* To compile .ui and qrc files, please first install [pyqt_distutils](https://github.com/ColinDuquesnoy/pyqt_distutils) module:
 
 ```bash
-sudo pip install pyqt-distutils
+sudo pip install virtualenv
+virtualenv env 
+source env/bin/activate
 ```
 
-You need of Qt Designer to open and edit .ui view files and QtLinguist to
+Install Pynocchio requeriments:
+
+```bash
+pip install -r requeriments-dev.txt
+```
+
+* You need of Qt Designer. To open and edit .ui view files and QtLinguist to
 translate .ts files.
 
-To compile .ui and qrc files, please first install pyqt_distutils module:
+> sudo apt-get -y install pyside-tools qt4-designer qt4-linguist-tools qt4-dev-tools
+
+To compile .ui and qrc files, use follow command:
 
 ```bash
 python setup.py build_ui
@@ -44,13 +48,14 @@ python setup.py build_ui
 * To compile .pro files, please use:
 
 ```bash
-python setup.py build_pro
+python setup.py compile_pro
 ```
 
 New .ui files must be added in `pyuic.json` file.
 
 #### Run Pynocchio
- To run pynocchio, only double-click in `pynocchio_run`, run `./pynocchio_run` or `python pynocchio_run`.
+
+ To run pynocchio, only double-click in `pynocchio-client.py`, run `./pynocchio-client.py` or `pynocchio-client.py`.
 
 ### To Do list:
 
