@@ -41,7 +41,7 @@ pip install -r requeriments-dev.txt
 * You will need of Qt Designer to open and edit `.ui` view files and QtLinguist to translate `.ts` files.
 
 ```bash
-sudo apt-get -y install pyside-tools qt4-designer qt4-linguist-tools qt4-dev-tools
+sudo apt-get -y install qttools5-dev-tools
 ```
 
 To compile .ui and qrc files, use follow command:
