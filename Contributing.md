@@ -18,7 +18,7 @@ Pynocchio Comic Reader makes use of follow dependencies:
 * PyQt5
 
 ```bash
-sudo apt-get install build-essential git python3-dev python3-pip libqt5sql5-sqlite unrar-free
+sudo apt-get install build-essential git python3-dev python3-pip qt5-qmake libqt5sql5-sqlite unrar-free
 ```
 
 Next step, create a python *virtualenv* inside of project directory.
