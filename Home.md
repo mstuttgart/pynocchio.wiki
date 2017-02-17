@@ -9,7 +9,7 @@ PyQt5 API.
 The current version is stable and we intend to improve it even more.
 
 * Support several view adjust modes using anti-aliasing.
-* Support the several image formates provide by Qt: JPG, JPEG, PNG, GIF, BMP, PBM, PGM, PPM, XBM, XPM.
+* Support the several image formates provide by Qt: JPG, JPEG, PNG, GIF, BMP, PBM, PGM, PPM, XBM, XPM, WEBP.
 * Support a several comic formats like .ZIP, .RAR, .TAR, .CBT, .CBR, .CBZ and etc
 * Elegant visual, free and easy to use.
 
