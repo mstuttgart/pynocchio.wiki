@@ -2,7 +2,7 @@
 Pynocchio is a image viewer specialized in manga/comic reading developed on
 PyQt5 API.
 
-![](https://lh3.googleusercontent.com/-p0TtjyX-GgM/VwwYhAAUjrI/AAAAAAAAF04/_JSom_IMmasZfnRn4EPhxKejjj_9aHzYwCCo/s1152-Ic42/snapshot11.png)
+![](https://github.com/pynocchio/pynocchio/raw/develop/data/screenshots/screenshot_02.png)
 
 ### Features
 
