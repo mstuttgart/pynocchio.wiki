@@ -2,7 +2,7 @@ If you'd like to contribute, please create a fork and issue pull requests! I am
 very open to newcomers, and will need all the help we can get to make the best
 comic reader available.
 
-### Get a clone
+#### Get a clone
 
 Fork this repository and make a git clone with follow command:
 
@@ -10,7 +10,7 @@ Fork this repository and make a git clone with follow command:
 git clone https://github.com/youusername/pynocchio.git
 ```
 
-### Install dependencies
+#### Install dependencies
 
 Pynocchio Comic Reader makes use of follow dependencies:
 
@@ -28,7 +28,7 @@ Next step, create a python *virtualenv* inside of project directory.
 git clone https://github.com/youusername/pynocchio.git
 cd pynocchio
 sudo pip install virtualenv
-virtualenv -p python3 env 
+virtualenv -p python3 env
 source env/bin/activate
 ```
 
@@ -60,11 +60,7 @@ python setup.py compile_pro
 
 To run Pynocchio, only double-click in `pynocchio-client.py`, run `./pynocchio-client.py` or `python pynocchio-client.py`.
 
-### To Do list:
-
-Please, see this project page [here](https://github.com/orgs/pynocchio/projects/1).
-
-### I found a bug!
+#### I found a bug!
 
 Please report any and all bugs using the project issue
 tracker. Be as precise as possible so that the bug can be found easier. Thanks!
